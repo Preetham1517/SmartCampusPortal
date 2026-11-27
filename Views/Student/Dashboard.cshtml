@@ -1,0 +1,45 @@
+﻿@model SmartCampusPortal.Models.Student
+
+@{
+    ViewData["Title"] = "Student Dashboard";
+}
+
+<div class="container mt-5">
+
+    <h2>Welcome, @Model.Name!</h2>
+
+    <p class="text-muted">
+        Smart Campus Service Portal
+    </p>
+
+    <div class="card shadow p-4 mt-4">
+
+        <h4>Student Profile</h4>
+
+        <p><b>Name:</b> @Model.Name</p>
+        <p><b>Email:</b> @Model.Email</p>
+        <p><b>Department:</b> @Model.Department</p>
+        <p><b>Phone:</b> @Model.Phone</p>
+
+    </div>
+
+    <div class="mt-4">
+        <a asp-controller="Service"
+           asp-action="Create"
+           class="btn btn-primary">
+            Request Campus Service
+        </a>
+
+        <a asp-controller="Service"
+           asp-action="MyRequests"
+           class="btn btn-success">
+            My Requests
+        </a>
+
+        <a asp-action="Logout"
+           class="btn btn-danger">
+            Logout
+        </a>
+    </div>
+
+</div>

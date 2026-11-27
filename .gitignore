@@ -1,0 +1,29 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+bin/
+obj/
+[Bb]uild/
+
+# Debug files
+*.pdb
+*.cache
+
+# Local database files
+*.mdf
+*.ldf
+
+# Development settings and secrets
+appsettings.Development.json
+secrets.json
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak

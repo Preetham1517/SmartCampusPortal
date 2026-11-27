@@ -1,0 +1,61 @@
+﻿@{
+    ViewData["Title"] = "Campus Service Request";
+}
+
+<div class="container mt-5" style="max-width:750px">
+
+    <h2 class="text-center mb-4">
+        Campus Service Request
+    </h2>
+
+    <div class="card shadow p-4">
+
+        <form asp-action="Create" method="post">
+
+            @Html.AntiForgeryToken()
+
+            <div class="mb-3">
+                <label class="form-label">Select Service</label>
+
+                <select name="ServiceType"
+                        class="form-select" required>
+
+                    <option value="">Select Service</option>
+                    <option>Library Service</option>
+                    <option>Hostel Maintenance</option>
+                    <option>Computer Lab</option>
+                    <option>WiFi Problem</option>
+                    <option>Classroom Maintenance</option>
+                    <option>Transportation</option>
+                    <option>Other</option>
+
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">
+                    Describe Your Problem
+                </label>
+
+                <textarea name="Description"
+                          class="form-control"
+                          rows="5"
+                          placeholder="Enter your problem..."
+                          required></textarea>
+            </div>
+
+            <button type="submit"
+                    class="btn btn-primary w-100">
+                Submit Request
+            </button>
+
+        </form>
+
+        <a asp-action="MyRequests"
+           class="btn btn-outline-secondary mt-3">
+            View My Requests
+        </a>
+
+    </div>
+
+</div>
